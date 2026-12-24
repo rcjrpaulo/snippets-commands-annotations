@@ -6,10 +6,10 @@
 // file .env
 
 // put secret key and access key (both are from user of IAM AWS), region of bucket, name of bucket
-// AWS_ACCESS_KEY_ID=CHAVE_REMOVIDA
-// AWS_SECRET_ACCESS_KEY=SEGREDO_REMOVIDO
+// AWS_ACCESS_KEY_ID=SUA_ACCESS_KEY
+// AWS_SECRET_ACCESS_KEY=SUA_SECRET_KEY
 // AWS_DEFAULT_REGION=us-west-2
-// AWS_BUCKET=grao
+// AWS_BUCKET=nome-do-bucket
 
 // view calling controller sending file to save in bucket
 

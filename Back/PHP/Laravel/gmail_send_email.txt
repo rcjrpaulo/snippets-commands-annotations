@@ -6,5 +6,5 @@ MAIL_PORT=465
 MAIL_USERNAME=email@gmail.com
 MAIL_PASSWORD=senhaDoEmail
 MAIL_ENCRYPTION=ssl
-MAIL_FROM_ADDRESS=paulo@agily.com.br
+MAIL_FROM_ADDRESS=remetente@exemplo.com
 MAIL_FROM_NAME="${APP_NAME}"

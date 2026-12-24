@@ -2,8 +2,8 @@
 
 public function webHookEcommerce($orcamento_id, $url)
 {
-    $urlEcommerce = "http://40.114.84.58/api/integrations/estimate/{$orcamento_id}/confirm";
-    $token = "ciwfmTJawfKQ4Tvsm8eaVlKarVPYsIA963j2uIxQnZhxFHPFHNOXWbr9OTd5";
+    $urlEcommerce = "https://ecommerce.exemplo.com/api/integrations/estimate/{$orcamento_id}/confirm";
+    $token = "SEU_TOKEN_AQUI";
     $client = new \GuzzleHttp\Client();
     $headers = ['Authorization' => "Bearer $token"];
     $form_params = ['contrato' => $url];
